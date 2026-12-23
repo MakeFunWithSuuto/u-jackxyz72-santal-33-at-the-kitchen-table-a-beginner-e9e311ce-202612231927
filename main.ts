@@ -31,13 +31,13 @@ const weighLines = [...OILS, ["95% perfumer's alcohol", alcoholG] as const].map(
 const RECIPE = [
   `Santal 33-Inspired Perfume: ${oilG} g oils + ${alcoholG} g alcohol = ${BATCH_G} g`,
   "Creamy sandalwood, powdery iris, soft leather.",
-  "Need: 0.1 g scale, 150 ml dark spray bottle, funnel, pipettes, gloves. Skin-safe perfume materials only. If a supplier's skin limit is below an amount here, use less and add alcohol.",
+  "Need: 0.1 g scale (300 g+), 150 ml dark jar, spray bottle, coffee filter, pipettes, gloves. Skin-safe perfume materials only. In 100 g, grams = %: if a supplier's skin limit is lower, use less, add alcohol.",
   "",
-  "1. WEIGH (window open, no flames). Zero scale with bottle on; add in order [scale reads]:",
+  "1. WEIGH: gloves on, window open, no flames. Tare the jar; add in order [scale total]:",
   ...weighLines,
   "2. MIX: cap; shake until crystals dissolve.",
-  "3. MACERATE cool, dark; shake daily week 1, then weekly. Curing time: 4 weeks. Cloudy? Chill, coffee-filter.",
-  "4. PATCH TEST before wearing: 1 drop inside elbow, wait 48 h. Red or itchy? Wash off, don't use. A clear test can't rule out allergy. Flammable; avoid eyes; keep from kids.",
+  "3. MACERATE cool, dark; shake daily week 1, then weekly. Curing time: 4 weeks. Filter into spray bottle.",
+  "4. PATCH TEST first: 1 drop inside elbow, wait 48 h. Red or itchy? Wash off, don't use. A clear test can't rule out allergy. Flammable: keep from eyes, kids.",
 ].join("\n");
 
 const NOTES = ["sandalwood", "cardamom", "iris", "violet", "ambrox", "leather", "papyrus", "cedar"];
